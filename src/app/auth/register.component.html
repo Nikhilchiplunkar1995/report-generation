@@ -1,0 +1,21 @@
+<div class="register-container">
+  <h2>Create Account</h2>
+  <form (ngSubmit)="register()" class="register-form">
+    <label for="username">Username</label>
+    <input [(ngModel)]="username" name="username" id="username" required>
+
+    <label for="password">Password</label>
+    <input [(ngModel)]="password" name="password" id="password" type="password" required>
+
+    <button type="submit">Register</button>
+
+    @if (error) {
+      <p class="error">{{ error }}</p>
+    }
+  </form>
+
+  <div class="login-link">
+    <p>Already have an account?</p>
+    <a routerLink="/login">Login here</a>
+  </div>
+</div>

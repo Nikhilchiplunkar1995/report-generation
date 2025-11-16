@@ -1,0 +1,21 @@
+<div class="login-container">
+  <h2>Login</h2>
+  <form (ngSubmit)="login()" class="login-form">
+    <label for="username">Username</label>
+    <input [(ngModel)]="username" name="username" id="username" required>
+
+    <label for="password">Password</label>
+    <input [(ngModel)]="password" name="password" id="password" type="password" required>
+
+    <button type="submit">Login</button>
+
+    @if (error) {
+      <p class="error">{{ error }}</p>
+    }
+  </form>
+
+  <div class="register-link">
+    <p>Don't have an account?</p>
+    <a routerLink="/register">Register here</a>
+  </div>
+</div>
